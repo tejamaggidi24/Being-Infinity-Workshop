@@ -2,3 +2,47 @@ h1 {
     color: violet;
     text-align:center;
 }
+
+.card{
+    border-style: solid;
+    border-color: black;
+    border-width: 2px;
+    width: 300px;
+    overflow: hidden;
+    border-radius: 20px;
+    /* display:inline-block; */
+    margin-right: auto;
+    margin-left:auto;
+    margin-top: 60px;
+    
+    }
+.img{
+    width: 300px;
+    
+}
+.name{
+    text-align: center;
+    
+}
+.gender{
+    text-align: center;
+    margin-top: -5px;
+    
+    /* font-weight: bold; */
+}
+.button{
+    /* margin-left: 95px; */
+    text-align: center;
+    margin-bottom: 10px;
+    border-radius: 15px;
+    width: 270px;
+    margin-left: 15px;
+    height: 34px;
+}
+.button:hover{
+    background-color: rgb(17, 99, 171);
+    cursor: pointer;
+    transition: 3s;
+    opacity: 0.8;
+    
+}
