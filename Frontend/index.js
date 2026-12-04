@@ -47,3 +47,18 @@ function randomuser(){
     })
 }
 
+async function myRandomUser() {
+
+    try{
+        let res = await fetch("http://localhost:5000/api/users/Myrandomuser");
+        let data = await res.json();
+        uimg.src = data.image;
+        uname.innerHTML= data.name;
+        ugender.innerHTML=data.gender;
+    }
+    catch(err)
+    {
+        console.log(err);
+    }    
+}
+
